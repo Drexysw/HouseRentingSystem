@@ -16,6 +16,7 @@ namespace HouseRentingSystem.Services.Houses
         private readonly HouseRentingDbContext data;
         private readonly IUserService users;
         private readonly IMapper mapper;
+        private readonly IMapper _somethingMapper
 
         public HouseService(HouseRentingDbContext data,
             IUserService users,

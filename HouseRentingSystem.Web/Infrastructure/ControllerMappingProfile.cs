@@ -9,7 +9,6 @@ namespace HouseRentingSystem.Web.Infrastructure
     {
         public ControllerMappingProfile()
         {
-            this.CreateMap<HouseDetailsServiceModel, HouseFormModel>();
             this.CreateMap<HouseDetailsServiceModel, HouseDetailsViewModel>();
         }
     }
