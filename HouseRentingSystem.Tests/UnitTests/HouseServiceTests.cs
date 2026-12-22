@@ -14,7 +14,6 @@ namespace HouseRentingSystem.Tests.UnitTests
         [OneTimeSetUp]
         public void SetUp()
         {
-            this.userService = new UserService(this.data, this.mapper);
             this.houseService = new HouseService(this.data, this.userService, this.mapper);
         }
 
